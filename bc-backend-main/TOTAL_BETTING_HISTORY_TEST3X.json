@@ -1,0 +1,515 @@
+[
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.12
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 11.25
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.24
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.35
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.1
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 6.68
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 2.15
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.43
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.08
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.37
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 1.64
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 8.34
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 74.89
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 2.97
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 25.12
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 3.15
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 27.67
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 4.98
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.67
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 7.4
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 2,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 10.8
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.33
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 5.31
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 2,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 5.04
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 3.37
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 19.54
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 6.39
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 4.49
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.46
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 2.04
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 2,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.06
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 2,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 36.69
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 37.78
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 2.31
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.45
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 0,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.89
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 3.39
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.3
+    },
+    {
+        "isRight": false,
+        "betOrNot": 0,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 3
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 2,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 4.64
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 2,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 12.11
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.86
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.26
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 1,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.74
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 1,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 1.57
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 5.34
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.02
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 2,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.69
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.55
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.21
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 1.61
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 2.06
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 0,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 1,
+        "payout": 135.82
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 1,
+        "entireTrend": 0,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.01
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 1,
+        "entireTrend": 2,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.47
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.02
+    },
+    {
+        "isRight": false,
+        "betOrNot": 1,
+        "engineTrend": 1,
+        "entireTrend": 1,
+        "currentIndex": 0,
+        "bettingType": 2,
+        "payout": 1.01
+    }
+]

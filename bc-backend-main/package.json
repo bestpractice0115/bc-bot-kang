@@ -1,0 +1,35 @@
+
+{
+  "name": "session-desk-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API and websocket for the local session desk.",
+  "main": "app.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "predev": "node check-node.js",
+    "dev": "nodemon app.js",
+    "prestart": "node check-node.js",
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "brain.js": "^2.0.0-beta.23",
+    "chalk": "^5.2.0",
+    "cors": "^2.8.5",
+    "crypto-js": "^4.1.1",
+    "dotenv": "^16.0.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.0",
+    "moment": "^2.29.3",
+    "mongoose": "^6.3.3",
+    "websocket": "^1.0.34"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  }
+}
